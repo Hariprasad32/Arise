@@ -1,7 +1,7 @@
 import { model, Schema } from "mongoose";
 
-import { ORGANIZATION_STATUS } from "../constants/organization-status.js";
-import { ONBOARDING_STEP } from "../constants/onboarding-step.js";
+import { ORGANIZATION_STATUS } from "../common/constants/organization-status.js";
+import { ONBOARDING_STEP } from "../common/constants/onboarding-step.js";
 import type { IOrganization, IOrgSettings } from "../types/organization.types.js";
 
 

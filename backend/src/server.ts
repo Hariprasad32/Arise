@@ -1,9 +1,7 @@
 import app from "./app.js";
 import { connectDatabase } from "./config/db.js";
 import http from "node:http" ;
-import { env } from "./config/env.js";
-
-
+import { env } from "./config/env.js" ;
 
 
 
@@ -20,8 +18,8 @@ const startServer = async (): Promise<void> => {
              }) ;
 
         }catch(error) {
-            console.error('failed to start server : ',error);
-            process.exit(1);
+            console.error('failed to start server : ',error) ;
+            process.exit(1) ;
         }
 }
 

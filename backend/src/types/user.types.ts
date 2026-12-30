@@ -1,6 +1,6 @@
 import { Types } from "mongoose";
-import { OrganizationRole } from "../../../common/constants/roles.js";
-import { UserStatus } from "../../../common/constants/user-status.js";
+import { OrganizationRole } from "../common/constants/roles.js";
+import { UserStatus } from "../common/constants/user-status.js";
 
 
 
@@ -11,9 +11,9 @@ export interface IUser {
     role:OrganizationRole;
     name:string;
     email:string;
-    phone:string;
+    phone?:string;
     passwordHash:string;
-    avatarUrl:string;
+    avatarUrl?:string;
     status:UserStatus;
     notificationPrefs:Record<string,unknown>;
     emailVerifiedAt:Date | null;

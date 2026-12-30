@@ -10,7 +10,7 @@ export const ORGANIZATION_ROLE ={
     ORG_ADMIN : "org_admin",
     HR_MANAGER:"hr_manager",
     MANAGER : "manager",
-    EMPLOYEES:"employees"
+    EMPLOYEE:"employee"
 } as const
 
 
