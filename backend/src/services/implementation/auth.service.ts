@@ -149,7 +149,7 @@ export class AuthService {
             throw new Error("Refresh token is invalid or expired");
         }
 
-        await this.authTokenRepository.consumeValidRefreshToken(storedToken._id) ;
+        await this.authTokenRepository.consumeValidRefreshToken(userId,tokenHash) ;
 
 
         const newPayload = {

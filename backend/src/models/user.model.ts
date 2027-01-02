@@ -1,7 +1,7 @@
 import { model, Schema } from "mongoose";
-import type { IUser } from "../../../types/user.types.js";
-import { ORGANIZATION_ROLE } from "../../../common/constants/roles.js";
-import { USER_STATUS } from "../../../common/constants/user-status.js";
+import type { IUser } from "../types/user.types.js";
+import { ORGANIZATION_ROLE } from "../common/constants/roles.js";
+import { USER_STATUS } from "../common/constants/user-status.js";
 
 
 
